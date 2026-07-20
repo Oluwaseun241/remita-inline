@@ -1,0 +1,28 @@
+# Development files
+src/
+dev/
+*.test.ts
+*.test.tsx
+
+# Build and tooling
+tsup.config.ts
+vite.config.ts
+tsconfig.json
+vitest.config.ts
+
+# Version control
+.git
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+
+# Misc
+*.md
+!README.md
+.npmignore
+.DS_Store
